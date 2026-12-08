@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 6px;
+}
+
+body{
+    min-height: 100%;
+    color: #bf0f0f;
+    background-color: #ffe1a1;
+}
+h1{
+    margin-top: 10px;
+    color: #1b8004;
+    background-color: #b8fba7;
+    padding: 12px;
+    line-height: 24px;
+    text-align: center;
+    font-weight: bolder;
+}
+p{
+    margin-top: 10px;
+    color: #020c0c;
+    background-color: #a5f6f6;
+    padding: 12px;
+}
+.index_list{
+    margin-top: 10px;
+    padding: 20px;
+    color: #600000;
+    background-color: #ffffff;
+}
+
+form, .my_button{
+    border:  thin solid #ff6600;
+    padding: 10px 20px 20px 20px;
+    box-shadow: 0 5px 5px rgb(198 8 53);
+    width: 800px;
+    margin: 0 auto;
+}
+form fieldset{
+    border:  thin solid #ff6600;
+    padding: 10px 20px 20px 20px;
+    box-shadow: 0 5px 5px rgb(255 102 0);
+}
+form fieldset legend{
+    text-align: center;
+    font-weight: bolder;
+}
+
+form label{
+    color: #4d0000;
+    font-weight: bolder;
+    font-size: 16px;
+}
+
+form input, form textarea{
+    width:  100%;
+    padding: 6px;
+    font-size: 18px;
+    border:  thin solid #c60835;
+    color: #ff0031;
+    font-weight: bolder;
+}
+form input:focus, form textarea:focus{
+    box-shadow: 0 5px 5px rgb(198 8 53);
+}
+form input[type="radio"], form input[type="checkbox"]{
+    width:  5%;
+}
+
+form select{
+    display: block;
+    width:  100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 18px;
+    border:  thin solid #e4e4e4;
+    background-color: white;
+    color: #555;
+}
+
+form textarea{
+    min-height: 100px;
+}
+
+form input::placeholder{
+    font-size: 16px;
+    color: #e47474;
+}
+
+form button, form input[type="submit"], .my_button{
+    background: #600000;
+    color: white;
+    border: none;
+    padding: 15px;
+    width:  100%;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+form button:active, form input[type="submit"]:active .my_button:active{
+    background-color: green;
+}
+
+.error{
+    margin-top: 10px;
+    color: #af0c0c;
+    background-color: #e8c7ce;
+    padding: 10px;
+    /*	display: none;*/
+    line-height: 24px;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.success{
+    margin-top: 30px;
+    background-color: #ccebcc;
+    padding: 10px;
+    color: green;
+    line-height: 24px;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.error_form_msg{
+    margin-top: 10px;
+    margin-left: 10px;
+    color: #af0c0c;
+    background-color: #e8c7ce;
+    padding: 4px;
+    /*	display: none;*/
+    text-align: center;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.menu{
+    background-color: #770a0a;
+    font-family: 'Nunito', sans-serif;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+}
+.menu li {
+    display: inline;
+    margin-right: 3px;
+    padding: 5px ;
+}
+.menu li a{
+    padding: 5px ;
+    border: solid ;
+    border-width: 5px 5px 5px 6px;
+    border-color: #c60835 #efe406 #ef08ef #1b8004 ;
+    background-color: black;
+}
+ul.menu li a:link{
+    color: white;
+}
+ul.menu li a:visited{
+    color: #ff6600;
+    background-color: #ffe1a1;
+}
+ul.menu li a:hover{
+    color: #ffe1a1;
+    background-color: #ff6600;
+}
+.menu li.coming-soon {
+    display: none;
+    visibility: hidden;
+}
+ul.menu li.login_link{
+    margin-left: auto;
+}
+
+table , tr, th, td{
+    font-family: Arial, sans-serif;
+    border:  thin solid #ff6600;
+    box-shadow: 0 5px 5px rgb(198 8 53);
+}
+
+ td {
+    padding: 2px ;       /* Text ke gird khuli jagah (spacing) */
+    text-align: center;
+    white-space: none;      /* Text ko agli line mein tootne se rokega */
+}
+th {
+    padding: 5px ;
+    background-color: #c60835;
+    font-weight: bold;
+    color: white;
+}
+
+ .table_container td form{
+    width:  auto;
+     border: none;
+     font-size: 18px;
+     cursor: pointer;
+}
+.table_container td input.my_button:hover{
+        background: #ff6600;
+        color: white;
+}
+.details_table_container td form, .row form{
+    width:  auto;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.details_table_container{
+    margin-left: 32%;
+}
+
+.details_table_container td {
+    padding: 10px ;       /* Text ke gird khuli jagah (spacing) */
+    text-align: center;
+    white-space: nowrap;      /* Text ko agli line mein tootne se rokega */
+}
+
+.details_table_container tr:hover , .table_container tr:hover {
+    background-color: #70001a;
+    color: #ffffff;
+    cursor: pointer;
+}
+.details_table_container td:hover , .table_container td:hover {
+    background-color: #b905ea;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.row {
+    display: flex;             /* Elements ko ek row mein lata hai */
+    justify-content: center;   /* Row ko horizontally (left-right se) center karta hai */
+    align-items: center;       /* Row ko vertically (upar-neeche se) center karta hai */
+    gap: 15px;                 /* Items ke darmiyan thoda fasla dene ke liye */
+}
+.row .box form{
+    padding: 2px;
+}
+.row .box input[type="submit"]:hover, .my_button:hover{
+   background-color: #ff6600;
+    color: #ffe1a1;
+}
+
