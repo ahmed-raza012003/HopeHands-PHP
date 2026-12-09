@@ -9,5 +9,5 @@
       <a href="donate.php">Donate Now</a> |
       <a href="contact.php">Contact Us</a>
     </p>
-    <p><em>This is a demonstration project created for a BS Computer Science semester assignment.</em></p>
+    
   </div>
