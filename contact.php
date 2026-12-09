@@ -31,7 +31,7 @@ if ( empty( $_SESSION['form_token'] ) ) {
       <h2>Contact Us</h2>
       <p>
         We would love to hear from you. Whether you have a question about our campaigns,
-        want to volunteer, or need help with a donation &mdash; feel free to get in touch with us.
+        want to volunteer, or need help with a donation - feel free to get in touch with us.
       </p>
     </div>
 
