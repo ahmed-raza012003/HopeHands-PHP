@@ -1,0 +1,8 @@
+FROM php:8.2-apache
+RUN apt-get update && apt-get install -y --no-install-recommends mariadb-server && rm -rf /var/lib/apt/lists/* && docker-php-ext-install mysqli
+WORKDIR /var/www/html
+COPY . /var/www/html/
+RUN mv /var/www/html/hopehands.sql /opt/hopehands.sql && mv /var/www/html/render-entrypoint.sh /usr/local/bin/render-entrypoint.sh && chmod +x /usr/local/bin/render-entrypoint.sh && chown -R www-data:www-data /var/www/html
+RUN printf '<?php\n$DBServer = "localhost";\n$DBUser = "mysoul";\n$DBPass = "mysoul";\n$DBName = "hopehands";\ndate_default_timezone_set("Asia/Karachi");\n?>\n' > /var/www/html/includes/config.php
+EXPOSE 80
+CMD ["render-entrypoint.sh"]
