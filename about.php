@@ -19,7 +19,7 @@ ob_clean();
       <h2>About HopeHands</h2>
       <p>
         HopeHands is a community-driven charitable initiative founded with a single purpose:
-        to bring hope and relief to those who need it most. We focus on two core areas &mdash;
+        to bring hope and relief to those who need it most. We focus on two core areas -
         medical assistance for poor patients and food support for needy families.
       </p>
     </div>
@@ -29,7 +29,7 @@ ob_clean();
     <div class="section">
       <h2>Why Was HopeHands Created?</h2>
       <p>
-        Every day, thousands of people across our country face a painful choice &mdash; buy food or buy medicine.
+        Every day, thousands of people across our country face a painful choice - buy food or buy medicine.
         Poor patients are turned away from hospitals because they cannot pay. Children sleep hungry
         because their families cannot afford groceries.
       </p>
