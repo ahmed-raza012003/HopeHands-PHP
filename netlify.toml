@@ -1,0 +1,8 @@
+[build]
+publish = "."
+
+[[redirects]]
+from = "/*"
+to = "https://hope-hands-p1sb.onrender.com/:splat"
+status = 200
+force = true
