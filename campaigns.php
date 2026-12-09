@@ -19,7 +19,7 @@ ob_clean();
       <h2>Our Campaigns</h2>
       <p>
         Below are our current and recent fundraising campaigns. Each campaign targets
-        a specific need &mdash; from covering surgery costs for a poor patient to providing
+        a specific need - from covering surgery costs for a poor patient to providing
         monthly food packages for struggling families.
       </p>
     </div>
