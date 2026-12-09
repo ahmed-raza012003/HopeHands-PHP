@@ -23,7 +23,7 @@ ob_clean();
         who cannot afford medical treatment, and needy families who struggle to put food on the table.
       </p>
       <p>
-        Every donation &mdash; big or small &mdash; makes a real difference in someone's life.
+        Every donation - big or small - makes a real difference in someone's life.
         Together, we can spread hope and bring relief to the most vulnerable members of our community.
       </p>
     </div>
@@ -35,7 +35,7 @@ ob_clean();
       <p>
         Our mission is simple: <strong>No one should suffer because they cannot afford help.</strong>
         HopeHands connects kind-hearted donors with people in genuine need, ensuring that funds
-        reach those who need them most &mdash; sick patients and hungry families.
+        reach those who need them most - sick patients and hungry families.
       </p>
     </div>
 
@@ -135,7 +135,7 @@ ob_clean();
       <h2>Make a Difference Today</h2>
       <p>
         Your generosity can change lives. Whether it is helping a patient receive life-saving treatment
-        or ensuring a family has food for the week &mdash; your donation matters.
+        or ensuring a family has food for the week - your donation matters.
       </p>
       <p>
         <a href="donate.php"><strong>Click here to Donate Now &rarr;</strong></a>
